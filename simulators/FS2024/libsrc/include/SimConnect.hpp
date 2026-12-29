@@ -3,7 +3,7 @@
 // Copyright (c) Microsoft Corporation. All Rights Reserved.
 //
 //-----------------------------------------------------------------------------
-// Updated per FS2024 SDK 1.6.9
+// Updated per FS2024 SDK 1.8.3
 
 #pragma once
 
@@ -810,7 +810,7 @@ SIMCONNECT_STRUCT SIMCONNECT_DATA_WAYPOINT
     double          Latitude;   // degrees
     double          Longitude;  // degrees
     double          Altitude;   // feet   
-    unsigned long   Flags;
+    unsigned int    Flags;
     double          ktsSpeed;   // knots
     double          percentThrottle;
 };

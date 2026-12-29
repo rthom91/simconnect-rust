@@ -3,7 +3,7 @@
 // Copyright (c) Microsoft Corporation. All Rights Reserved.
 //
 //-----------------------------------------------------------------------------
-// Updated per FS2020 SDK 0.24.5
+// Updated per FS2020 SDK 0.24.6
 
 #pragma once
 
